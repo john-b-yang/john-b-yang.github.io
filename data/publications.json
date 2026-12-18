@@ -40,9 +40,11 @@
                 {"name": "John Yang"}
             ],
             "year": 2027,
-            "paper": "https://swesweep.com/paper",
+            "paper": "https://arxiv.org/abs/2611.35250",
             "code": "facebookresearch/swe-sweep",
             "site": "https://swesweep.com/",
+            "tweet": "https://x.com/KLieret/status/2105670833574465933",
+            "poster": "static/pictures/posters/2027-SWEsweep.png",
             "venue": "ICLR"
         },
         {
@@ -66,6 +68,7 @@
             "code": "facebookresearch/ProgramBench",
             "paper": "https://arxiv.org/abs/2605.03546",
             "tweet": "https://x.com/jyangballin/status/2051677497562210552",
+            "talk": "https://x.com/jyangballin/status/2062254956389061008",
             "poster": "static/pictures/posters/2026-ProgramBench.png",
             "venue": "NeurIPS (Datasets & Benchmarks)"
         },
